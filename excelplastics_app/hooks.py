@@ -166,6 +166,33 @@ app_license = "mit"
 # 	],
 # }
 
+fixtures = [
+    "Custom Field",
+    "Property Setter",
+    "Client Script",
+    "Server Script",
+    "Custom DocPerm",
+    {
+        "dt": "Print Format",
+        "filters": [
+            ["module", "in", ["Excel Plastics"]]
+        ]
+    },
+    {
+        "dt": "Report",
+        "filters": [
+            ["module", "in", ["Excel Plastics"]]
+        ]
+    },
+    {
+        "dt": "DocType",
+        "filters": [
+            ["module", "in", ["Excel Plastics"]]
+        ]
+    }
+]
+
+
 # Testing
 # -------
 
